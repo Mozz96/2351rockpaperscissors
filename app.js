@@ -45,6 +45,7 @@ const game = ()=> {
                     computerHand.src = `/assets/${computerChoice}.png`;
                 }, 2000)
 
+                //animation
                 playerHand.style.animation = "shakePlayer 2s ease";
                 computerHand.style.animation = "shakeComputer 2s ease";
             });
